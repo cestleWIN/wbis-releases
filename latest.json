@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
-  "notes": "First version for Strategic Partners: welcome screen, Business Profile, import template, help guides and update check.",
-  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.3.0/WBIS-Setup-0.3.0.exe"
+  "version": "0.4.0",
+  "notes": "Rating Mode, Goals & Scorecard, Events & Presentations, marketing territory ZIP codes, and referral money labeled as income.",
+  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.4.0/WBIS-Setup-0.4.0.exe"
 }
