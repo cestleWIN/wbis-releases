@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
-  "notes": "Edit interactions and follow-ups in a pop-up, full campaign names in Campaign History, and a No Email priority for REALTORS without an email address.",
-  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.6.0/WBIS-Setup-0.6.0.exe"
+  "version": "0.6.1",
+  "notes": "No Email REALTORS who get an email address are now suggested for C instead of Unrated.",
+  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.6.1/WBIS-Setup-0.6.1.exe"
 }
