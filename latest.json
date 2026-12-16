@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
-  "notes": "Territory Map of your marketing ZIP codes, and a Territory filter on the REALTORS list and in Outreach.",
-  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.5.0/WBIS-Setup-0.5.0.exe"
+  "version": "0.6.0",
+  "notes": "Edit interactions and follow-ups in a pop-up, full campaign names in Campaign History, and a No Email priority for REALTORS without an email address.",
+  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.6.0/WBIS-Setup-0.6.0.exe"
 }
