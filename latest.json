@@ -1,5 +1,5 @@
 {
-  "version": "0.7.2",
-  "notes": "Birthday and work anniversary reminders: add them to a REALTOR and WBIS reminds you on the Dashboard a week ahead, so there's time to send a card. Today's are on the call list too.",
-  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.7.2/WBIS-Setup-0.7.2.exe"
+  "version": "0.7.3",
+  "notes": "Fixes: a REALTOR's interactions and timeline now list the newest first (a reply shows above the email it answered), and dates sort correctly into the new year.",
+  "windows_url": "https://github.com/cestleWIN/wbis-releases/releases/download/v0.7.3/WBIS-Setup-0.7.3.exe"
 }
